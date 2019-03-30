@@ -1,6 +1,6 @@
 You can restrict the selection of selector when using the add-in.
 
-Let's just say you want to buy this item.
+Let's just say you want to use this item.
 ```
 <input type="text" class="firstInp" required-ec="warning" maxlength-ec="20" value="" />
 ```
