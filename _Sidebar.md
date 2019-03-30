@@ -1,0 +1,1 @@
+![Nazım Mert Bilgi](http://nazimmertbilgi.com/wp-content/uploads/photo.jpg)
